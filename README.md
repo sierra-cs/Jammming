@@ -1,16 +1,83 @@
-# React + Vite
+# Jammming by SierraCS Studio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React web application that allows users to search the Spotify library, create custom playlists, and save them directly to their Spotify account.
 
-Currently, two official plugins are available:
+![Jammming Screenshot](public/screenshot.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔍 **Search Spotify** - Search for songs by title, artist, or album
+- ➕ **Build a Playlist** - Add tracks from search results to a custom playlist
+- ➖ **Remove Tracks** - Remove songs from your playlist
+- ✏️ **Rename Your Playlist** - Click the playlist name to edit it
+- 📝 **Add a Description** - Give your playlist a custom description
+- 💾 **Save to Spotify** - Export your playlist directly to your Spotify account
+- 🔄 **Duplicate Prevention** - Adding the same song twice is blocked automatically
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- **React** - Component-based UI
+- **Vite** - Build tool and development server
+- **CSS Modules** - Scoped component styling
+- **Spotify Web API** - Search and playlist management
+- **PKCE Authorization Flow** - Secure OAuth authentication (replaces deprecated Implicit Grant Flow)
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Node.js installed
+- A Spotify account (premium required Web API)
+- A Spotify Developer account
+
+### Installation
+
+1. Clone the repository:
+2. Navigate into the project folder
+3. Install dependencies
+4. Create a `.env` file in the root of the project
+5. Set up your Spotify Developer app:
+   - Go to [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
+   - Create a new app
+   - Add your redirect URI (e.g. `http://127.0.0.1:5173`) under app settings
+   - Copy your Client ID into the `.env` file
+
+6. Start the development server
+7. 7. Open your browser and navigate to `http://127.0.0.1:5173`
+
+---
+
+## Usage
+
+1. The app will prompt you to log in with your Spotify account
+2. Search for a song, artist, or album using the search bar
+3. Click **Add to Playlist** to add tracks to your custom playlist
+4. Click the playlist name or description to edit them
+5. Click **Save to Spotify** to export the playlist to your Spotify account
+
+---
+
+## Environment Variables
+
+This project requires the following environment variable:
+
+| Variable | Description |
+|---|---|
+| `VITE_SPOTIFY_CLIENT_ID` | Your Spotify app's Client ID from the Developer Dashboard |
+
+---
+
+## Author
+
+**Sierra Stephenson** - [SierraCS Studio](https://github.com/sierra-cs)
+
+---
+
+## Acknowledgements
+
+Built as part of the Codecademy Front-End Engineer Career Path.
