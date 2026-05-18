@@ -1,0 +1,29 @@
+.container {
+    display: column;
+    gap: 10px;
+    min-height: 100vh;
+    background-color: #251E0E;
+    color: #C5D6B8;
+    padding: 20px;
+    width: 100%;
+}
+
+.title {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 56px;
+    text-align: center;
+    letter-spacing: 20px;
+    color: #F1EADA;
+    font-weight: 500;
+}
+
+.resultsContainer {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.header {
+    align-items: center;
+    padding-bottom: 20px;
+}

@@ -1,0 +1,18 @@
+.container {
+    flex: 1;
+    background-color: #3a2e18;
+    border: 1px solid #C5D6B8;
+    border-radius: 6px;
+    min-height: 100vh;
+    align-items: center;
+}
+
+.heading {
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    color: #F1EADA;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
